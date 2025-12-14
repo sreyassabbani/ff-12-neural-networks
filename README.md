@@ -1,3 +1,7 @@
-# ff-12-neural-networks
+# Building Neural Networks from Scratch
 
-wsg
+Please use the below command to get all the required packages:
+```
+pip install -r requirements.txt
+```
+Then, add your code to plot the dataset in start.py!
